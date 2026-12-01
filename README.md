@@ -62,5 +62,5 @@ leetcode-problem-solving/
 ## 📝 Summary
 
 This repository is a personal archive of LeetCode problems I've solved to improve my coding skills and prepare for technical interviews.  
-It reflects my commitment to consistent practice and structured learning in data structures and algorithms.
+It reflects my commitment to consistent practice and structured learning in data structures and algorithms
 
